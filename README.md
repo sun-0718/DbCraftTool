@@ -2,77 +2,77 @@
 
 ## Camera
 - DbCraftTool.Camera.JJTakeAPhotoCamera
-	- ¹¹Ôì(IP,Port)
+	- æ„é€ (IP,Port)
 
-|    | ËµÃ÷ |
+|    | è¯´æ˜ |
 | ----- | -- |
-| CameraConnected   | Ïà»úÅÄÕÕ·µ»Ø Bitmap ÊÂ¼ş   | 
-| path   | Ä¬ÈÏ±£´æÂ·¾¶   | 
-| Connect   | Á¬½Ó |
-| SendCommand   | ·¢ËÍÃüÁî |
-| GetImage   | ±£´æÍ¼Ïñµ½path |
-| Dispose   | ¹Ø±ÕÁ¬½Ó |
+| CameraConnected   | ç›¸æœºæ‹ç…§è¿”å› Bitmap äº‹ä»¶   | 
+| path   | é»˜è®¤ä¿å­˜è·¯å¾„   | 
+| Connect   | è¿æ¥ |
+| SendCommand   | å‘é€å‘½ä»¤ |
+| GetImage   | ä¿å­˜å›¾åƒåˆ°path |
+| Dispose   | å…³é—­è¿æ¥ |
 
 - DbCraftTool.Camera.ScanHome 
 
-|    | ËµÃ÷ |
+|    | è¯´æ˜ |
 | ----- | -- | 
-| Connect   | Á¬½Ó |
-| DisConnect   | ¹Ø±ÕÁ¬½Ó |
-| GetScan   | ·¢ËÍÉ¨ÂëÃüÁî |
-| SendAndReceive   | ·¢ËÍÖ¸Áî |
+| Connect   | è¿æ¥ |
+| DisConnect   | å…³é—­è¿æ¥ |
+| GetScan   | å‘é€æ‰«ç å‘½ä»¤ |
+| SendAndReceive   | å‘é€æŒ‡ä»¤ |
 
 ## Database
 - DbCraftTool.Database.General
 
-|    | ËµÃ÷ |
+|    | è¯´æ˜ |
 | ----- | -- |
-| DbCraftIgnoreFieldAttribute   | ±ê¼ÇÒªºöÂÔµÄ×Ö¶Î   | 
-| DbCraftTableAttribute   | ±ê¼Ç±íÃû £¨Ä¬ÈÏÀàÃû£©   | 
-| DbType   | Êı¾İ¿âÀàĞÍ   |
+| DbCraftIgnoreFieldAttribute   | æ ‡è®°è¦å¿½ç•¥çš„å­—æ®µ   | 
+| DbCraftTableAttribute   | æ ‡è®°è¡¨å ï¼ˆé»˜è®¤ç±»åï¼‰   | 
+| DbType   | æ•°æ®åº“ç±»å‹   |
 
 - DbCraftTool.DatabaseSQL
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| SetDbCraft   | Éú³ÉsqlÇ°ĞèÒªÉèÖÃType | ÀàĞÍ  |
-| CreateTableMySQL   | ·µ»Ø½¨±íÓï¾ä | |
-| Insert   | ·µ»Ø²åÈëÓï¾ä |   |
-| Update   | ·µ»Ø¸üĞÂÓï¾ä | Ä¬ÈÏÖµ  id = @id |
-| Delete   | ·µ»ØÉ¾³ıÓï¾ä | Ä¬ÈÏÖµ  id = @id |
-| Select   | ·µ»Ø²éÑ¯Óï¾ä |   |
+| SetDbCraft   | ç”Ÿæˆsqlå‰éœ€è¦è®¾ç½®Type | ç±»å‹  |
+| CreateTableMySQL   | è¿”å›å»ºè¡¨è¯­å¥ | |
+| Insert   | è¿”å›æ’å…¥è¯­å¥ |   |
+| Update   | è¿”å›æ›´æ–°è¯­å¥ | é»˜è®¤å€¼  id = @id |
+| Delete   | è¿”å›åˆ é™¤è¯­å¥ | é»˜è®¤å€¼  id = @id |
+| Select   | è¿”å›æŸ¥è¯¢è¯­å¥ |   |
 
 - DbCraftTool.Database
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| SQLConn   | Êı¾İ¿âÁ´½Ó×Ö·û´® |   |
-| DbSQLType   | Êı¾İ¿âÀàĞÍ |General.DbType.MYSQL |
-| SelRunSQL   | Ö´ĞĞÖ¸¶¨²éÑ¯Óï¾ä | Óï¾ä,²ÎÊı |
-| ExRunSQL   | Ö´ĞĞÖ¸¶¨Ôö¼Ó/ĞŞ¸Ä/É¾³ı | Óï¾ä,²ÎÊı |
-| Add   | ²åÈë | ²ÎÊı |
-| Del   | É¾³ı | ²ÎÊı,Ìõ¼ş |
-| Update   | ĞŞ¸Ä | ²ÎÊı,Ìõ¼ş |
-| Select   | ²éÑ¯ | Ìõ¼ş£¬²ÎÊı |
-| TranV1   | ÊÂÎñ²Ù×÷ | Óï¾ä¼¯ºÏ£¬²ÎÊı¼¯ºÏ£¨Ö»Ö´ĞĞÔö¼Ó/ĞŞ¸Ä/É¾³ı£© |
+| SQLConn   | æ•°æ®åº“é“¾æ¥å­—ç¬¦ä¸² |   |
+| DbSQLType   | æ•°æ®åº“ç±»å‹ |General.DbType.MYSQL |
+| SelRunSQL   | æ‰§è¡ŒæŒ‡å®šæŸ¥è¯¢è¯­å¥ | è¯­å¥,å‚æ•° |
+| ExRunSQL   | æ‰§è¡ŒæŒ‡å®šå¢åŠ /ä¿®æ”¹/åˆ é™¤ | è¯­å¥,å‚æ•° |
+| Add   | æ’å…¥ | å‚æ•° |
+| Del   | åˆ é™¤ | å‚æ•°,æ¡ä»¶ |
+| Update   | ä¿®æ”¹ | å‚æ•°,æ¡ä»¶ |
+| Select   | æŸ¥è¯¢ | æ¡ä»¶ï¼Œå‚æ•° |
+| TranV1   | äº‹åŠ¡æ“ä½œ | è¯­å¥é›†åˆï¼Œå‚æ•°é›†åˆï¼ˆåªæ‰§è¡Œå¢åŠ /ä¿®æ”¹/åˆ é™¤ï¼‰ |
 
 PS: SQLServer 
-- Ğè×ÔĞĞÔÚNuGetÖĞÏÂÔØ Microsoft.Data.SqlClient 
-- ³õÊ¼»¯Ê±ºòĞèÒªÉèÖÃ 
+- éœ€è‡ªè¡Œåœ¨NuGetä¸­ä¸‹è½½ Microsoft.Data.SqlClient 
+- åˆå§‹åŒ–æ—¶å€™éœ€è¦è®¾ç½® 
 	- DbCraftTool.Database.SqlServerType = typeof(Microsoft.Data.SqlClient.SqlConnection);
 
-PS: SQLite ÒÀÀµ e_sqlite3 Ğè×ÔĞĞÏÂÔØ·ÅÈëÔËĞĞÄ¿Â¼
+PS: SQLite ä¾èµ– e_sqlite3 éœ€è‡ªè¡Œä¸‹è½½æ”¾å…¥è¿è¡Œç›®å½•
 
 ## DateTimeTool
 
 - DbCraftTool.DateTimeTool
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| DateTimeSecondDifference   | ¼ÆËã²î  s | ¿ªÊ¼Ê±¼ä,½áÊøÊ±¼ä |
-| DateTimeDaysDifference   | »ñÈ¡Óëµ±Ç°ÈÕÆÚÏà²î¶àÉÙÌì | Ê±¼ä |
-| DateTimeCurrentUnixTimestamp   |  »ñÈ¡µ±Ç°Ê±¼ä´Á£¨UnixÊ±¼ä´Á£©   |   |
-| DateTimeUnixTimestampToDateTime   | ½«UnixÊ±¼ä´Á×ª»»ÎªDateTime  | Ê±¼ä´Á£¨UnixÊ±¼ä´Á£© | 
+| DateTimeSecondDifference   | è®¡ç®—å·®  s | å¼€å§‹æ—¶é—´,ç»“æŸæ—¶é—´ |
+| DateTimeDaysDifference   | è·å–ä¸å½“å‰æ—¥æœŸç›¸å·®å¤šå°‘å¤© | æ—¶é—´ |
+| DateTimeCurrentUnixTimestamp   |  è·å–å½“å‰æ—¶é—´æˆ³ï¼ˆUnixæ—¶é—´æˆ³ï¼‰   |   |
+| DateTimeUnixTimestampToDateTime   | å°†Unixæ—¶é—´æˆ³è½¬æ¢ä¸ºDateTime  | æ—¶é—´æˆ³ï¼ˆUnixæ—¶é—´æˆ³ï¼‰ | 
 
 
 
@@ -81,89 +81,89 @@ PS: SQLite ÒÀÀµ e_sqlite3 Ğè×ÔĞĞÏÂÔØ·ÅÈëÔËĞĞÄ¿Â¼
 
 - DbCraftTool.DbCraftDocument.General
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| DocAttribute   | DOC ÌØĞÔ | ±êÌâ,ÅÅĞò,ÁĞÃû |
-| ExcelEnum   |  Excel ÎÄ¼ş¸ñÊ½Ã¶¾Ù |   |
-| VoDocGet   |  ÀàÖĞ»ñÈ¡ÎÄµµĞèÒªµÄ¶ÔÏó   |   | 
+| DocAttribute   | DOC ç‰¹æ€§ | æ ‡é¢˜,æ’åº,åˆ—å |
+| ExcelEnum   |  Excel æ–‡ä»¶æ ¼å¼æšä¸¾ |   |
+| VoDocGet   |  ç±»ä¸­è·å–æ–‡æ¡£éœ€è¦çš„å¯¹è±¡   |   | 
 
 - DbCraftTool.DbCraftDocument.General.VoDocGet
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| GetFieldValuesByReflection   | »ñÈ¡Ö¸¶¨×Ö¶ÎµÄÖµ | Àà,Ö¸¶¨×Ö¶Î |
-| GetClassName   |  »ñÈ¡±êÌâ | ÀàĞÍ  |
-| GetTableNames   |  »ñÈ¡×Ö¶Î¼¯ºÏ | ÀàĞÍ  |
+| GetFieldValuesByReflection   | è·å–æŒ‡å®šå­—æ®µçš„å€¼ | ç±»,æŒ‡å®šå­—æ®µ |
+| GetClassName   |  è·å–æ ‡é¢˜ | ç±»å‹  |
+| GetTableNames   |  è·å–å­—æ®µé›†åˆ | ç±»å‹  |
 
 - DbCraftTool.DbCraftDocument.Excel.ExcelTool
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| GenerateExcel   | Éú³ÉÎÄ¼ş | ¼¯ºÏ,ÎÄ¼ş´æ·ÅÂ·¾¶£¬ÎÄ¼şÀàĞÍ |
+| GenerateExcel   | ç”Ÿæˆæ–‡ä»¶ | é›†åˆ,æ–‡ä»¶å­˜æ”¾è·¯å¾„ï¼Œæ–‡ä»¶ç±»å‹ |
 
 - DbCraftTool.DbCraftDocument.PDF.PDFTool
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| GeneratePdf   | Éú³ÉÎÄ¼ş | ¼¯ºÏ,ÎÄ¼ş´æ·ÅÂ·¾¶£¬²Ù×÷ÈË | 
+| GeneratePdf   | ç”Ÿæˆæ–‡ä»¶ | é›†åˆ,æ–‡ä»¶å­˜æ”¾è·¯å¾„ï¼Œæ“ä½œäºº | 
 
 
 
 ## DomainController
 - DbCraftTool.Vo.DomainControllerVo
-	- Óò¿Ø¹¦ÄÜÊ¹ÓÃÀà
+	- åŸŸæ§åŠŸèƒ½ä½¿ç”¨ç±»
 
 - DbCraftTool.DomainController
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| WinYK   | µÇÂ¼Óò¿Ø£¬»ñÈ¡½ÇÉ« | Óò¿Ø¹¦ÄÜÊ¹ÓÃÀà | 
+| WinYK   | ç™»å½•åŸŸæ§ï¼Œè·å–è§’è‰² | åŸŸæ§åŠŸèƒ½ä½¿ç”¨ç±» | 
 
 ## EasyDarwin
 
 - DbCraftTool.EasyDarwin
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| EasyDarwinISRun   | ÊÇ·ñÔËĞĞ |  false  | 
-| EasyDarwinDLTime   | ¼ä¸ô¶à¾ÃµÇÂ¼Ò»´Î,1=30s |  121  | 
-| EasyDarwinJKTime   | ¼ä¸ô¶à¾Ã¼¤»îÒ»´Î |  30  | 
-| EasyDarwinUserName   | ÕËºÅ |     | 
-| EasyDarwinPass   | ÃÜÂë |     | 
-| EasyDarwinISRun   | ÊÇ·ñÔËĞĞ |  false  | 
-| EasyDarwinStart   | ÔËĞĞ |  id ¼¯ºÏ,Ç°×º  | 
-| EasyDarwinStop   | Í£Ö¹ |     | 
+| EasyDarwinISRun   | æ˜¯å¦è¿è¡Œ |  false  | 
+| EasyDarwinDLTime   | é—´éš”å¤šä¹…ç™»å½•ä¸€æ¬¡,1=30s |  121  | 
+| EasyDarwinJKTime   | é—´éš”å¤šä¹…æ¿€æ´»ä¸€æ¬¡ |  30  | 
+| EasyDarwinUserName   | è´¦å· |     | 
+| EasyDarwinPass   | å¯†ç  |     | 
+| EasyDarwinISRun   | æ˜¯å¦è¿è¡Œ |  false  | 
+| EasyDarwinStart   | è¿è¡Œ |  id é›†åˆ,å‰ç¼€  | 
+| EasyDarwinStop   | åœæ­¢ |     | 
 
 
 ## EncryptionAndDecryption
 
 - DbCraftTool.EncryptionAndDecryption
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| passPhrase   | ÃÜÔ¿ |     | 
-| Encrypt   | ¼ÓÃÜ |  ĞèÒª¼ÓÃÜµÄ×Ö·û´®  | 
-| Decrypt   | ½âÃÜ |  ĞèÒª½âÃÜµÄ×Ö·û´®  | 
+| passPhrase   | å¯†é’¥ |     | 
+| Encrypt   | åŠ å¯† |  éœ€è¦åŠ å¯†çš„å­—ç¬¦ä¸²  | 
+| Decrypt   | è§£å¯† |  éœ€è¦è§£å¯†çš„å­—ç¬¦ä¸²  | 
 
 
 ## HTTP
 
 - DbCraftTool.HTTP
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| HttpRequest   |  ÇëÇó·½·¨ |   url,ÇëÇó·½Ê½,ÇëÇó²ÎÊı,´«ÊäÀàĞÍ,ÇëÇóÍ·,Remove Accept-Encoding  |  
+| HttpRequest   |  è¯·æ±‚æ–¹æ³• |   url,è¯·æ±‚æ–¹å¼,è¯·æ±‚å‚æ•°,ä¼ è¾“ç±»å‹,è¯·æ±‚å¤´,Remove Accept-Encoding  |  
 
 
 ## JSON
 
 - DbCraftTool.JSON
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| Copy   |  ÇëÇó·½·¨ | Éî¿½±´  |  
-| SerializeObject   |  ÇëÇó·½·¨ |   ½«¶ÔÏóĞòÁĞ»¯ÎªJSON¸ñÊ½ |  
-| DeserializeJsonToObject   |  ÇëÇó·½·¨ |    ½âÎöJSON×Ö·û´®Éú³É¶ÔÏóÊµÌå  |  
+| Copy   |  è¯·æ±‚æ–¹æ³• | æ·±æ‹·è´  |  
+| SerializeObject   |  è¯·æ±‚æ–¹æ³• |   å°†å¯¹è±¡åºåˆ—åŒ–ä¸ºJSONæ ¼å¼ |  
+| DeserializeJsonToObject   |  è¯·æ±‚æ–¹æ³• |    è§£æJSONå­—ç¬¦ä¸²ç”Ÿæˆå¯¹è±¡å®ä½“  |  
 
 
 
@@ -172,11 +172,11 @@ PS: SQLite ÒÀÀµ e_sqlite3 Ğè×ÔĞĞÏÂÔØ·ÅÈëÔËĞĞÄ¿Â¼
 
 - DbCraftTool.KeyDisabled.KeyDisabledListener
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| Keys   |   Ä¬ÈÏ½ûÓÃµÄ°´¼üÁĞ±í |  Key.LWin, Key.RWin  |  
-| CreateInstance   |  ¿ªÆô°´¼ü½ûÓÃ¼àÌıÆ÷µ¥Àı |  |  
-| Dispose   |  È¡Ïû |    |  
+| Keys   |   é»˜è®¤ç¦ç”¨çš„æŒ‰é”®åˆ—è¡¨ |  Key.LWin, Key.RWin  |  
+| CreateInstance   |  å¼€å¯æŒ‰é”®ç¦ç”¨ç›‘å¬å™¨å•ä¾‹ |  |  
+| Dispose   |  å–æ¶ˆ |    |  
 
 
 
@@ -185,38 +185,38 @@ PS: SQLite ÒÀÀµ e_sqlite3 Ğè×ÔĞĞÏÂÔØ·ÅÈëÔËĞĞÄ¿Â¼
 
 - DbCraftTool.Vo.LogRes
 
-|    | ËµÃ÷ | 
+|    | è¯´æ˜ | 
 | ----- | -----  |  
-| TypeStr   |   ÀàĞÍ |  
-| Text   |  ÄÚÈİ |  
-| LogTime   |  Ê±¼ä |  
+| TypeStr   |   ç±»å‹ |  
+| Text   |  å†…å®¹ |  
+| LogTime   |  æ—¶é—´ |  
 
 - DbCraftTool.LogTool
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| BeforeLogText   |   ÈÕÖ¾Î¯ÍĞ | DbCraftTool.Vo.LogRes  |  
-| LogPath   |  ÈÕÖ¾Â·¾¶ | D:\\DbCraftLogs |  
-| logNet   |  ÈÕÖ¾ |    |  
-| Dispose   |  ¹Ø±Õ |    |  
-| Write¡£¡£¡£   |  ÈÕÖ¾Ğ´Èë·½·¨ |    |   
+| BeforeLogText   |   æ—¥å¿—å§”æ‰˜ | DbCraftTool.Vo.LogRes  |  
+| LogPath   |  æ—¥å¿—è·¯å¾„ | D:\\DbCraftLogs |  
+| logNet   |  æ—¥å¿— |    |  
+| Dispose   |  å…³é—­ |    |  
+| Writeã€‚ã€‚ã€‚   |  æ—¥å¿—å†™å…¥æ–¹æ³• |    |   
 
 ## StringTool
 - DbCraftTool.StringTool
 
-|    | ËµÃ÷ | ²ÎÊı |
+|    | è¯´æ˜ | å‚æ•° |
 | ----- | -----  | --------  |
-| StringMD5Hash   |   MD5¼ÓÃÜ·½·¨ | ĞèÒª¼ÓÃÜµÄ×Ö·û´®  |  
-| StringIsMD5Hash   |  ÅĞ¶Ïµ±Ç°×Ö·û´®ÓëMD5¼ÓÃÜºóµÄ×Ö·û´®ÊÇ·ñÒ»ÖÂµÄ·½·¨ | Î´¼ÓÃÜ×Ö·û´®,¼ÓÃÜ×Ö·û´® |  
-| StringIsValid   |  ÅĞ¶Ï×Ö·û´®ÊÇ·ñ°üº¬´óĞ¡Ğ´×ÖÄ¸ºÍÊı×Ö£¬ÇÒ³¤¶È´óÓÚ7  |    |  
-| StringIsValidUrl   |  ÅĞ¶Ï×Ö·û´®ÊÇ·ñÎªurl |    |  
-| StringIsPossibleUrlWithIpAndPort   |  ÅĞ¶Ï×Ö·û´®ÊÇ·ñÎªurl |    |  
-| StringIsValidIPv4   |  Æ¥ÅäIPv4µØÖ·  |    |  
-| StringIsValidPath   |  ÅĞ¶Ï×Ö·û´®ÊÇ·ñÎªÂ·¾¶ |    |  
-| GetNumbersAtStart   |  ½ØÈ¡×Ö·û´®Ç°×ºÎªÊı×Ö(°üº¬Ğ¡Êıµã) |    |  
-| CanPingIp   |  ÅĞ¶ÏipÊÇ·ñÍ¨Ñ¶ |    |  
-| ExtractIpAndPortFromUrl   |  »ñÈ¡ip ¶Ë¿Ú |    |  
-| GetIpAddresses   |  »ñÈ¡IPÊı×é |  Òª½âÎöµÄÓòÃû£¨ÀıÈç "example.com"£©  |  
+| StringMD5Hash   |   MD5åŠ å¯†æ–¹æ³• | éœ€è¦åŠ å¯†çš„å­—ç¬¦ä¸²  |  
+| StringIsMD5Hash   |  åˆ¤æ–­å½“å‰å­—ç¬¦ä¸²ä¸MD5åŠ å¯†åçš„å­—ç¬¦ä¸²æ˜¯å¦ä¸€è‡´çš„æ–¹æ³• | æœªåŠ å¯†å­—ç¬¦ä¸²,åŠ å¯†å­—ç¬¦ä¸² |  
+| StringIsValid   |  åˆ¤æ–­å­—ç¬¦ä¸²æ˜¯å¦åŒ…å«å¤§å°å†™å­—æ¯å’Œæ•°å­—ï¼Œä¸”é•¿åº¦å¤§äº7  |    |  
+| StringIsValidUrl   |  åˆ¤æ–­å­—ç¬¦ä¸²æ˜¯å¦ä¸ºurl |    |  
+| StringIsPossibleUrlWithIpAndPort   |  åˆ¤æ–­å­—ç¬¦ä¸²æ˜¯å¦ä¸ºurl |    |  
+| StringIsValidIPv4   |  åŒ¹é…IPv4åœ°å€  |    |  
+| StringIsValidPath   |  åˆ¤æ–­å­—ç¬¦ä¸²æ˜¯å¦ä¸ºè·¯å¾„ |    |  
+| GetNumbersAtStart   |  æˆªå–å­—ç¬¦ä¸²å‰ç¼€ä¸ºæ•°å­—(åŒ…å«å°æ•°ç‚¹) |    |  
+| CanPingIp   |  åˆ¤æ–­ipæ˜¯å¦é€šè®¯ |    |  
+| ExtractIpAndPortFromUrl   |  è·å–ip ç«¯å£ |    |  
+| GetIpAddresses   |  è·å–IPæ•°ç»„ |  è¦è§£æçš„åŸŸåï¼ˆä¾‹å¦‚ "example.com"ï¼‰  |  
 
 
 
@@ -224,7 +224,7 @@ PS: SQLite ÒÀÀµ e_sqlite3 Ğè×ÔĞĞÏÂÔØ·ÅÈëÔËĞĞÄ¿Â¼
 
 - DbCraftTool.TypeTool
 
-|    | ËµÃ÷ | 
+|    | è¯´æ˜ | 
 | ----- | -----  |  
-| InstantiationType   |   ´«ÈëĞèÒªÊµÀı»¯µÄÀàĞÍ,¼°¹¹Ôìº¯ÊıËùĞèµÄ²ÎÊı / ·µ»ØÊµÀı»¯ºóµÄ¶ÔÏó |   
+| InstantiationType   |   ä¼ å…¥éœ€è¦å®ä¾‹åŒ–çš„ç±»å‹,åŠæ„é€ å‡½æ•°æ‰€éœ€çš„å‚æ•° / è¿”å›å®ä¾‹åŒ–åçš„å¯¹è±¡ |   
 
