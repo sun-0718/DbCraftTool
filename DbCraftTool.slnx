@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="DbCraftTool/DbCraftTool.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="NET472Demo/NET472Demo.csproj" Id="5816ce3b-a7ad-49af-8998-3aa99d790b21">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="NET6/NET6.csproj" Id="11ba6dcb-e333-40d9-aa1d-6d2c13d37cf1">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

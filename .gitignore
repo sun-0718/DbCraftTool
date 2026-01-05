@@ -1,0 +1,12 @@
+**/unpackage/
+**/.hbuilderx/
+
+**/.vs/
+**/.config/
+**/bin/
+**/obj/
+**/logs/
+
+**/.idea/
+**/dist/
+**/package-lock.json

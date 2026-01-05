@@ -1,0 +1,25 @@
+﻿<Window x:Class="NET472Demo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NET472Demo"
+        mc:Ignorable="d"
+        Title="DEMO" Height="640" Width="1200">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+            <StackPanel x:Name="main">
+
+            </StackPanel>
+        </ScrollViewer>
+
+        <TextBox x:Name="text" TextWrapping="Wrap" Grid.Column="1" Padding="10" FontSize="20"></TextBox>
+
+    </Grid>
+</Window>
+
