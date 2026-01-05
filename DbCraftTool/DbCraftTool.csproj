@@ -27,7 +27,12 @@
   </ItemGroup>
 
   <ItemGroup>
-
+ 
+    <!--Interop.BarTender -->
+    <Reference Include="Interop.BarTender">
+      <HintPath>..\packages\Interop.BarTender.dll</HintPath>
+    </Reference>
+    
     <!--图像处理 -->
     <Reference Include="System.Drawing.Common">
       <HintPath>..\packages\System.Drawing.Common.dll</HintPath>
