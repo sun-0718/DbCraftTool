@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq; 
 
-namespace DbCraftTool.Print
+namespace DbCraftTool
 {
     /// <summary>
     /// 打印机 打印标签

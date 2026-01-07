@@ -4,7 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 
-namespace DbCraftTool.GitHubUpdateIP
+namespace DbCraftTool
 {
     /// <summary>
     /// GitHub  更新 IP

@@ -27,7 +27,12 @@
   </ItemGroup>
 
   <ItemGroup>
- 
+    
+    <!--RFID -->
+    <Reference Include="GReaderApi">
+      <HintPath>..\packages\GReaderApi.dll</HintPath>
+    </Reference>
+
     <!--Interop.BarTender -->
     <Reference Include="Interop.BarTender">
       <HintPath>..\packages\Interop.BarTender.dll</HintPath>

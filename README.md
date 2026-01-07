@@ -146,6 +146,15 @@ PS: SQLite 依赖 e_sqlite3 需自行下载放入运行目录
 | Decrypt   | 解密 |  需要解密的字符串  | 
 
 
+## GitHubUpdateIP
+
+- DbCraftTool.GitHubUpdateIP
+
+|    | 说明 | 参数 |
+| ----- | -----  | --------  |
+| UpdateGitHubIP   | 更新IP |     |  
+
+
 ## HTTP
 
 - DbCraftTool.HTTP
@@ -200,6 +209,52 @@ PS: SQLite 依赖 e_sqlite3 需自行下载放入运行目录
 | logNet   |  日志 |    |  
 | Dispose   |  关闭 |    |  
 | Write。。。   |  日志写入方法 |    |   
+
+
+
+## PLC
+
+- DbCraftTool.DbCraftToolPLC
+
+|    | 说明 | 参数 |
+| ----- | -----  | --------  |
+| OnListenInStatus   | 监听连接状态 |     |  
+| ListenInStatusTime   | 监听连接状态间隔时间 毫秒   |   3000  |  
+| StopMonitor   | 停止监听 |     |  
+| CreateInstance   | 单例  |     |  
+| pLCType   | plc 类型 |     |  
+| IP   | IP |     |  
+| Port   | Port |     |  
+| IsConnectedStatus   | 连接状态 |     |  
+| Connect   | 连接 |     |  
+| DisConnect   | 断开连接 |     |  
+| Read   | 读取  |     |  
+| Write   | 写入 |     |  
+
+## Print 
+
+- DbCraftTool.Print
+
+|    | 说明 | 参数 |
+| ----- | -----  | --------  |
+| path   | 文件路径 |     |   
+| CreateInstance   | 单例  |     |  
+| Close   | 关闭  |     |  
+| InitPrint   | 初始化 |     |  
+| RunPrint   | 打印运行 |  模板参数    |  
+
+## RFID 
+
+- DbCraftTool.RFID.RFIDLF
+
+|    | 说明 | 参数 |
+| ----- | -----  | --------  |
+| OnEncapedTagEpcInfo   | 回调获取AntId，Epc，Tid等信息 |     |   
+| OnEncapedTagEpcMsgOver   | if(null != msg) logover  |     |  
+| Status   | 状态  |     |  
+| Start   | 开启 |     |  
+| Stop   | 停止 |      |   
+
 
 ## StringTool
 - DbCraftTool.StringTool
